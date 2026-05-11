@@ -1,0 +1,1257 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Isenção de IR para Aposentados com Doença Grave — Dr. Renan Calgarotto</title>
+  <meta name="description" content="Aposentado com doença grave não precisa pagar imposto de renda. Especialista em Direito Tributário, Previdenciário e da Saúde.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Roboto+Slab:wght@400;600;700;800&family=Sora:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" href="assets/logo/logo-icon-navy.png">
+  <link rel="apple-touch-icon" href="assets/logo/logo-icon-navy.png">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/lottie-web/5.12.2/lottie.min.js"></script>
+
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --navy-deep:  #060f1e;
+      --navy-dark:  #081A2E;
+      --navy-mid:   #0d2540;
+      --navy-light: #133356;
+      --gold-a:     #DBB57B;
+      --gold-b:     #756142;
+      --gold-c:     #c9a05a;
+      --gold-grad:  linear-gradient(135deg, #DBB57B 20%, #756142 50%, #DBB57B 80%);
+      --white:      #ffffff;
+      --off-white:  #eef1f5;
+      --muted:      #8fa4be;
+      --card-bg:    rgba(13, 37, 64, 0.6);
+      --card-bd:    rgba(219, 181, 123, 0.22);
+      --radius:     18px;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Roboto', sans-serif;
+      background: var(--navy-deep);
+      color: var(--white);
+      line-height: 1.65;
+      overflow-x: hidden;
+    }
+
+    /* ─── UTILITÁRIOS ─── */
+    .container { width: 100%; max-width: 1100px; margin: 0 auto; padding: 0 28px; }
+
+    .gold { background: var(--gold-grad); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
+
+    .tag {
+      display: inline-block;
+      font-family: 'Sora', sans-serif;
+      font-size: 0.68rem; font-weight: 700;
+      letter-spacing: 0.2em; text-transform: uppercase;
+      color: var(--gold-a);
+      border: 1px solid rgba(219,181,123,0.3);
+      background: rgba(219,181,123,0.07);
+      padding: 5px 16px; border-radius: 100px;
+      margin-bottom: 16px;
+    }
+
+    .section-title {
+      font-family: 'Roboto Slab', serif;
+      font-size: clamp(1.65rem, 4vw, 2.5rem);
+      font-weight: 800; line-height: 1.2;
+      margin-bottom: 16px;
+    }
+
+    .section-sub {
+      font-size: 1rem; color: var(--muted);
+      max-width: 560px; line-height: 1.75;
+    }
+
+    .gold-bar {
+      width: 52px; height: 3px;
+      background: var(--gold-grad);
+      border-radius: 4px;
+      margin: 20px 0 0;
+    }
+    .center { text-align: center; }
+    .center .section-sub { margin: 0 auto; }
+    .center .gold-bar { margin: 20px auto 0; }
+
+    /* ─── HEADER ─── */
+    header {
+      position: fixed; top: 0; left: 0; right: 0; z-index: 200;
+      padding: 14px 0;
+      background: rgba(6,15,30,0.85);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border-bottom: 1px solid rgba(219,181,123,0.1);
+    }
+    header .container { display: flex; align-items: center; justify-content: space-between; }
+
+    .logo {
+      display: flex; align-items: center; gap: 12px;
+      text-decoration: none; color: var(--white);
+    }
+    .logo-icon, .logo-icon-img {
+      width: 42px; height: 42px;
+      border-radius: 8px;
+      flex-shrink: 0;
+      display: block;
+      object-fit: contain;
+    }
+    .logo-icon-img { background: transparent; }
+    .logo-text { font-family: 'Roboto Slab', serif; font-size: 0.95rem; font-weight: 700; line-height: 1.2; }
+    .logo-text span { display: block; font-family: 'Roboto', sans-serif; font-size: 0.7rem; font-weight: 400; color: var(--gold-a); letter-spacing: 0.05em; }
+
+    .btn-wp {
+      display: inline-flex; align-items: center; gap: 9px;
+      background: #25D366; color: #fff;
+      font-family: 'Roboto', sans-serif;
+      font-size: 0.82rem; font-weight: 700;
+      padding: 10px 22px; border-radius: 100px;
+      text-decoration: none;
+      box-shadow: 0 4px 18px rgba(37,211,102,0.3);
+      transition: transform 0.2s, box-shadow 0.2s;
+      white-space: nowrap;
+    }
+    .btn-wp svg { width: 17px; height: 17px; flex-shrink: 0; fill: currentColor; }
+    .btn-wp:hover { transform: translateY(-2px); box-shadow: 0 8px 26px rgba(37,211,102,0.45); }
+
+    /* ─── HERO ─── */
+    #hero {
+      position: relative;
+      min-height: 100vh;
+      display: flex; align-items: center; justify-content: center;
+      text-align: center;
+      padding: 130px 0 90px;
+      overflow: hidden;
+    }
+
+    .hero-video-wrap {
+      position: absolute; inset: 0; z-index: 0;
+      overflow: hidden;
+    }
+    .hero-video-wrap video {
+      width: 100%; height: 100%;
+      object-fit: cover;
+      object-position: center;
+    }
+    .hero-overlay {
+      position: absolute; inset: 0;
+      background:
+        linear-gradient(180deg, rgba(6,15,30,0.82) 0%, rgba(8,26,46,0.75) 60%, rgba(6,15,30,0.92) 100%);
+    }
+
+    .hero-content { position: relative; z-index: 2; max-width: 800px; margin: 0 auto; text-align: center; }
+
+    .hero-badge {
+      display: inline-flex; align-items: center; gap: 10px;
+      border: 1px solid rgba(219,181,123,0.35);
+      background: rgba(219,181,123,0.08);
+      border-radius: 100px; padding: 7px 20px;
+      font-family: 'Roboto', sans-serif;
+      font-size: 0.78rem; font-weight: 500; color: var(--gold-a);
+      margin-bottom: 28px;
+      letter-spacing: 0.04em;
+    }
+    .hero-dot {
+      width: 8px; height: 8px; border-radius: 50%;
+      background: #25D366;
+      box-shadow: 0 0 8px rgba(37,211,102,0.9);
+      animation: blink 2.2s ease-in-out infinite;
+      flex-shrink: 0;
+    }
+    @keyframes blink { 0%,100%{opacity:1;} 50%{opacity:0.4;} }
+
+    #hero h1 {
+      font-family: 'Roboto Slab', serif;
+      font-size: clamp(2rem, 5.5vw, 3.4rem);
+      font-weight: 800; line-height: 1.18;
+      color: var(--white);
+      margin-bottom: 22px;
+      text-align: center;
+    }
+
+    #hero .sub {
+      font-size: clamp(1rem, 2.5vw, 1.18rem);
+      color: var(--muted);
+      max-width: 620px; margin: 0 auto 42px;
+      line-height: 1.75;
+      font-weight: 300;
+      text-align: center;
+    }
+    #hero .sub strong { color: var(--off-white); font-weight: 500; }
+
+    .btn-hero {
+      display: inline-flex; align-items: center; gap: 13px;
+      background: linear-gradient(135deg, #25D366 0%, #1aa34a 100%);
+      color: #fff;
+      font-family: 'Roboto', sans-serif;
+      font-size: 1.08rem; font-weight: 700;
+      padding: 18px 44px; border-radius: 100px;
+      text-decoration: none;
+      box-shadow: 0 6px 30px rgba(37,211,102,0.38);
+      transition: transform 0.25s, box-shadow 0.25s;
+      letter-spacing: 0.01em;
+    }
+    .btn-hero svg { width: 24px; height: 24px; fill: currentColor; flex-shrink: 0; }
+    .btn-hero:hover { transform: translateY(-3px) scale(1.02); box-shadow: 0 14px 40px rgba(37,211,102,0.52); }
+
+    .hero-trust {
+      display: flex; align-items: center; justify-content: center;
+      flex-wrap: wrap; gap: 10px 28px; margin-top: 44px;
+    }
+    .trust-item {
+      display: flex; align-items: center; gap: 8px;
+      font-size: 0.82rem; color: var(--muted);
+    }
+    .trust-item svg { width: 16px; height: 16px; flex-shrink: 0; }
+    .trust-divider { width: 1px; height: 18px; background: rgba(255,255,255,0.1); }
+
+    /* ─── STRIP ─── */
+    #strip {
+      background: var(--navy-light);
+      border-top: 1px solid rgba(219,181,123,0.15);
+      border-bottom: 1px solid rgba(219,181,123,0.15);
+      padding: 18px 0; overflow: hidden;
+    }
+    .strip-inner {
+      display: flex; align-items: center; gap: 0;
+      animation: marquee 28s linear infinite;
+      width: max-content;
+    }
+    @keyframes marquee { from{transform:translateX(0)} to{transform:translateX(-50%)} }
+    .strip-item {
+      display: flex; align-items: center; gap: 10px;
+      padding: 0 36px;
+      font-size: 0.82rem; font-weight: 500;
+      color: var(--gold-a); white-space: nowrap;
+      border-right: 1px solid rgba(219,181,123,0.2);
+    }
+    .strip-item svg { width: 16px; height: 16px; fill: var(--gold-a); flex-shrink: 0; }
+
+    /* ─── SEÇÃO 2 — QUEM TEM DIREITO ─── */
+    #quem {
+      padding: 96px 0;
+      background: linear-gradient(180deg, var(--navy-deep) 0%, var(--navy-dark) 100%);
+    }
+    .diseases-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+      gap: 20px;
+    }
+    .disease-card {
+      background: var(--card-bg);
+      border: 1px solid var(--card-bd);
+      border-radius: var(--radius);
+      padding: 32px 24px 28px;
+      display: flex; flex-direction: column; align-items: center;
+      text-align: center; gap: 16px;
+      backdrop-filter: blur(8px);
+      transition: transform 0.3s, border-color 0.3s, box-shadow 0.3s;
+    }
+    .disease-card:hover {
+      transform: translateY(-6px);
+      border-color: rgba(219,181,123,0.5);
+      box-shadow: 0 18px 48px rgba(0,0,0,0.45);
+    }
+    .disease-card.featured {
+      background: linear-gradient(135deg, rgba(219,181,123,0.1) 0%, rgba(117,97,66,0.08) 100%);
+      border-color: rgba(219,181,123,0.4);
+    }
+
+    .d-icon {
+      width: 68px; height: 68px; border-radius: 16px;
+      background: linear-gradient(135deg, #0d2540 0%, #133356 100%);
+      border: 1px solid rgba(219,181,123,0.28);
+      display: flex; align-items: center; justify-content: center;
+      flex-shrink: 0;
+    }
+    .d-icon svg { width: 34px; height: 34px; }
+    .d-icon svg path, .d-icon svg circle, .d-icon svg rect, .d-icon svg polygon {
+      fill: url(#goldGrad);
+    }
+
+    .disease-card h3 {
+      font-family: 'Roboto Slab', serif;
+      font-size: 0.98rem; font-weight: 700;
+      color: var(--white); line-height: 1.3;
+    }
+    .disease-card.featured h3 { color: var(--gold-a); }
+    .disease-card p { font-size: 0.8rem; color: var(--muted); line-height: 1.6; }
+
+    /* ─── SVG DEFS (gradient reutilizável) ─── */
+    .svg-defs { position: absolute; width: 0; height: 0; overflow: hidden; }
+
+    /* ─── SEÇÃO 3 — COMO FUNCIONA ─── */
+    #como {
+      padding: 96px 0;
+      background: linear-gradient(180deg, var(--navy-dark) 0%, var(--navy-mid) 100%);
+      position: relative; overflow: hidden;
+    }
+    #como::after {
+      content: '';
+      position: absolute; top: -180px; right: -180px;
+      width: 500px; height: 500px; border-radius: 50%;
+      background: radial-gradient(circle, rgba(219,181,123,0.05) 0%, transparent 70%);
+      pointer-events: none;
+    }
+    .steps-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 28px; position: relative; z-index: 1;
+    }
+    .step-card {
+      background: var(--card-bg);
+      border: 1px solid var(--card-bd);
+      border-radius: var(--radius);
+      padding: 44px 36px;
+      position: relative;
+      backdrop-filter: blur(8px);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+    .step-card:hover { transform: translateY(-4px); box-shadow: 0 20px 50px rgba(0,0,0,0.4); }
+
+    .step-num {
+      font-family: 'Roboto Slab', serif;
+      font-size: 4.5rem; font-weight: 900; line-height: 1;
+      background: var(--gold-grad); -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent; background-clip: text;
+      opacity: 0.65; margin-bottom: 18px;
+    }
+    .step-card h3 {
+      font-family: 'Roboto Slab', serif;
+      font-size: 1.22rem; font-weight: 700;
+      color: var(--white); margin-bottom: 12px;
+    }
+    .step-card p { font-size: 0.9rem; color: var(--muted); line-height: 1.75; }
+
+    .step-label {
+      position: absolute; top: 26px; right: 26px;
+      background: rgba(219,181,123,0.1);
+      border: 1px solid rgba(219,181,123,0.28);
+      border-radius: 100px; padding: 4px 13px;
+      font-size: 0.68rem; font-weight: 700;
+      color: var(--gold-a); letter-spacing: 0.12em; text-transform: uppercase;
+    }
+
+    /* ─── SEÇÃO 4 — DEPOIMENTOS ─── */
+    #depoimentos {
+      padding: 96px 0;
+      background: linear-gradient(180deg, var(--navy-mid) 0%, var(--navy-deep) 100%);
+    }
+    .test-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 24px;
+    }
+    .test-card {
+      background: var(--card-bg);
+      border: 1px solid var(--card-bd);
+      border-radius: var(--radius);
+      padding: 34px 30px;
+      backdrop-filter: blur(8px);
+      transition: transform 0.3s;
+    }
+    .test-card:hover { transform: translateY(-4px); }
+
+    .stars { display: flex; gap: 4px; margin-bottom: 18px; }
+    .stars svg { width: 17px; height: 17px; fill: var(--gold-a); }
+
+    .test-card blockquote {
+      font-size: 0.93rem; color: var(--off-white);
+      line-height: 1.8; font-style: italic;
+      border-left: 3px solid var(--gold-b);
+      padding-left: 18px; margin-bottom: 26px;
+    }
+    .test-author { display: flex; align-items: center; gap: 14px; }
+    .t-avatar {
+      width: 46px; height: 46px; border-radius: 50%; flex-shrink: 0;
+      background: linear-gradient(135deg, var(--navy-light) 0%, var(--navy-mid) 100%);
+      border: 2px solid rgba(219,181,123,0.35);
+      display: flex; align-items: center; justify-content: center;
+      font-family: 'Roboto Slab', serif;
+      font-size: 1rem; font-weight: 700; color: var(--gold-a);
+    }
+    .t-name { font-weight: 700; font-size: 0.88rem; color: var(--white); }
+    .t-city { font-size: 0.76rem; color: var(--muted); }
+    .t-badge {
+      display: inline-flex; align-items: center; gap: 6px;
+      margin-top: 16px;
+      background: rgba(37,211,102,0.08);
+      border: 1px solid rgba(37,211,102,0.22);
+      border-radius: 100px; padding: 4px 13px;
+      font-size: 0.7rem; font-weight: 700; color: #4ade80;
+    }
+    .t-badge svg { width: 12px; height: 12px; fill: currentColor; }
+
+    /* ─── SEÇÃO 5 — SOBRE DR. RENAN ─── */
+    #sobre {
+      padding: 96px 0;
+      background: linear-gradient(180deg, var(--navy-deep) 0%, var(--navy-dark) 100%);
+    }
+    .sobre-wrap {
+      display: grid;
+      grid-template-columns: 1fr 1.45fr;
+      gap: 72px; align-items: center;
+    }
+    .photo-col { position: relative; }
+    .photo-box {
+      position: relative; border-radius: 22px; overflow: hidden;
+      aspect-ratio: 3/4;
+      background: linear-gradient(135deg, var(--navy-mid) 0%, var(--navy-light) 100%);
+      border: 2px solid rgba(219,181,123,0.22);
+      box-shadow: 0 28px 70px rgba(0,0,0,0.55);
+    }
+    .photo-box img {
+      width: 100%; height: 100%;
+      object-fit: cover; object-position: top center;
+      display: block;
+    }
+    /* placeholder enquanto a foto não é adicionada */
+    .photo-placeholder {
+      width: 100%; height: 100%;
+      display: flex; flex-direction: column;
+      align-items: center; justify-content: center;
+      gap: 14px; color: var(--muted);
+    }
+    .photo-placeholder svg { width: 64px; height: 64px; opacity: 0.3; }
+    .photo-placeholder p { font-size: 0.82rem; opacity: 0.5; }
+
+    .photo-stat {
+      position: absolute; bottom: -18px; right: -18px;
+      width: 132px; border-radius: 16px;
+      background: rgba(8,26,46,0.9);
+      border: 1px solid rgba(219,181,123,0.3);
+      backdrop-filter: blur(12px);
+      padding: 18px 14px;
+      text-align: center;
+    }
+    .photo-stat .num {
+      font-family: 'Roboto Slab', serif;
+      font-size: 2.1rem; font-weight: 900;
+      background: var(--gold-grad); -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent; background-clip: text;
+      line-height: 1;
+    }
+    .photo-stat .lbl { font-size: 0.7rem; color: var(--muted); margin-top: 4px; line-height: 1.4; }
+
+    .sobre-text h2 {
+      font-family: 'Roboto Slab', serif;
+      font-size: clamp(1.7rem, 3.5vw, 2.4rem);
+      font-weight: 800; line-height: 1.2; margin-bottom: 20px;
+    }
+    .sobre-text .bio {
+      font-size: 0.96rem; color: var(--muted);
+      line-height: 1.85; margin-bottom: 30px;
+    }
+    .sobre-text .bio strong { color: var(--off-white); font-weight: 500; }
+
+    .esp-tags { display: flex; flex-wrap: wrap; gap: 9px; margin-bottom: 34px; }
+    .esp {
+      background: rgba(19,51,86,0.8);
+      border: 1px solid rgba(219,181,123,0.28);
+      border-radius: 100px; padding: 6px 16px;
+      font-size: 0.78rem; font-weight: 600; color: var(--gold-a);
+    }
+
+    .creds { display: flex; flex-direction: column; gap: 13px; }
+    .cred {
+      display: flex; align-items: center; gap: 11px;
+      font-size: 0.87rem; color: var(--muted);
+    }
+    .cred svg { width: 18px; height: 18px; flex-shrink: 0; }
+    .cred svg path { fill: var(--gold-a); }
+
+    /* ─── SEÇÃO 6 — CTA FINAL ─── */
+    #cta {
+      padding: 100px 0;
+      background: linear-gradient(135deg, var(--navy-dark) 0%, var(--navy-mid) 60%, var(--navy-dark) 100%);
+      position: relative; overflow: hidden;
+    }
+    #cta::before {
+      content: '';
+      position: absolute; inset: 0;
+      background: radial-gradient(ellipse 65% 65% at 50% 50%, rgba(219,181,123,0.06) 0%, transparent 70%);
+      pointer-events: none;
+    }
+    .cta-box {
+      position: relative; z-index: 1;
+      max-width: 700px; margin: 0 auto;
+      background: rgba(6,15,30,0.55);
+      border: 1px solid rgba(219,181,123,0.22);
+      border-radius: 28px; padding: 64px 52px;
+      backdrop-filter: blur(14px);
+      box-shadow: 0 28px 90px rgba(0,0,0,0.5);
+      text-align: center;
+    }
+    .cta-box h2 {
+      font-family: 'Roboto Slab', serif;
+      font-size: clamp(1.7rem, 4vw, 2.5rem);
+      font-weight: 800; line-height: 1.2; margin-bottom: 16px;
+    }
+    .cta-box p {
+      font-size: 1rem; color: var(--muted);
+      line-height: 1.75; margin-bottom: 36px;
+    }
+    .cta-box p strong { color: var(--gold-a); }
+
+    .cta-perks {
+      display: flex; flex-wrap: wrap; justify-content: center;
+      gap: 8px 24px; margin-bottom: 38px;
+    }
+    .perk {
+      display: flex; align-items: center; gap: 8px;
+      font-size: 0.83rem; color: var(--muted);
+    }
+    .perk svg { width: 16px; height: 16px; flex-shrink: 0; }
+    .perk svg path { fill: var(--gold-a); }
+
+    /* ─── FOOTER ─── */
+    footer {
+      background: var(--navy-deep);
+      border-top: 1px solid rgba(219,181,123,0.1);
+      padding: 34px 0; text-align: center;
+    }
+    footer p { font-size: 0.78rem; color: var(--muted); line-height: 1.8; }
+    footer a { color: var(--gold-a); text-decoration: none; }
+    footer a:hover { text-decoration: underline; }
+
+    /* ─── BOTAO FLUTUANTE ─── */
+    .float-wp {
+      position: fixed; bottom: 26px; right: 26px; z-index: 999;
+      display: flex; align-items: center; gap: 11px;
+      background: #25D366; color: #fff;
+      font-family: 'Roboto', sans-serif;
+      font-size: 0.86rem; font-weight: 700;
+      padding: 14px 22px; border-radius: 100px;
+      text-decoration: none;
+      box-shadow: 0 6px 28px rgba(37,211,102,0.48);
+      transition: transform 0.3s, box-shadow 0.3s;
+      animation: slideUp 0.5s ease 1.2s both;
+    }
+    .float-wp svg { width: 21px; height: 21px; fill: currentColor; flex-shrink: 0; }
+    .float-wp:hover { transform: scale(1.05) translateY(-2px); box-shadow: 0 12px 38px rgba(37,211,102,0.62); }
+    @keyframes slideUp { from{opacity:0;transform:translateY(18px)} to{opacity:1;transform:translateY(0)} }
+
+    /* ─── RESPONSIVE ─── */
+    @media (max-width: 900px) {
+      .sobre-wrap { grid-template-columns: 1fr; gap: 40px; }
+      .photo-col { max-width: 300px; margin: 0 auto; }
+    }
+
+    /* ── TABLET ── */
+    @media (max-width: 768px) {
+      .container { padding: 0 18px; }
+
+      header { padding: 12px 0; }
+      .logo-text { font-size: 0.88rem; }
+      .logo-icon { width: 34px; height: 34px; }
+
+      #hero { padding: 110px 0 72px; min-height: 100svh; }
+      #hero h1 { font-size: clamp(1.75rem, 6vw, 2.4rem); }
+      #hero .sub { font-size: 0.97rem; margin-bottom: 32px; }
+
+      .hero-badge { font-size: 0.72rem; padding: 6px 16px; margin-bottom: 22px; }
+      .btn-hero { font-size: 0.98rem; padding: 16px 32px; }
+
+      .trust-divider { display: none; }
+      .hero-trust { gap: 10px 18px; margin-top: 32px; }
+      .trust-item { font-size: 0.78rem; }
+
+      #strip { padding: 14px 0; }
+      .strip-item { font-size: 0.76rem; padding: 0 26px; }
+
+      #quem, #como, #depoimentos, #sobre, #cta { padding: 72px 0; }
+
+      .section-title { font-size: clamp(1.45rem, 5vw, 2rem); }
+      .section-sub { font-size: 0.92rem; }
+
+      .diseases-grid { grid-template-columns: repeat(2, 1fr); gap: 14px; }
+      .disease-card { padding: 24px 16px 20px; gap: 12px; }
+      .d-icon { width: 56px; height: 56px; border-radius: 13px; }
+      .d-icon svg { width: 28px; height: 28px; }
+      .disease-card h3 { font-size: 0.88rem; }
+      .disease-card p { font-size: 0.74rem; }
+
+      .steps-grid { grid-template-columns: 1fr; gap: 20px; }
+      .step-card { padding: 32px 26px; }
+      .step-num { font-size: 3.5rem; }
+
+      .test-grid { grid-template-columns: 1fr; gap: 18px; }
+      .test-card { padding: 26px 22px; }
+
+      .cta-box { padding: 44px 28px; }
+      .cta-box h2 { font-size: clamp(1.5rem, 5vw, 2rem); }
+    }
+
+    /* ── MOBILE ── */
+    @media (max-width: 480px) {
+      .container { padding: 0 16px; }
+
+      header { padding: 10px 0; }
+      .logo-text { font-size: 0.82rem; }
+      .btn-wp { font-size: 0; width: 40px; height: 40px; padding: 0;
+                border-radius: 50%; justify-content: center; }
+      .btn-wp svg { width: 20px; height: 20px; margin: 0; }
+
+      #hero { padding: 100px 0 64px; }
+      #hero h1 { font-size: clamp(1.6rem, 7vw, 2rem); line-height: 1.22; }
+      #hero .sub { font-size: 0.92rem; line-height: 1.7; padding: 0 4px; }
+
+      .hero-badge { font-size: 0.68rem; padding: 5px 14px; }
+      .btn-hero { font-size: 0.96rem; padding: 16px 26px; width: 100%; justify-content: center; }
+      .hero-trust { flex-direction: column; align-items: center; gap: 8px; margin-top: 26px; }
+      .trust-item { font-size: 0.8rem; }
+
+      .strip-item { font-size: 0.72rem; padding: 0 20px; }
+
+      #quem, #como, #depoimentos, #sobre, #cta { padding: 56px 0; }
+
+      .section-title { font-size: clamp(1.35rem, 6vw, 1.75rem); }
+      .section-sub { font-size: 0.88rem; }
+      .tag { font-size: 0.62rem; padding: 4px 13px; }
+
+      .diseases-grid { grid-template-columns: repeat(2, 1fr); gap: 10px; }
+      .disease-card { padding: 20px 12px 16px; gap: 10px; border-radius: 14px; }
+      .d-icon { width: 50px; height: 50px; border-radius: 11px; }
+      .d-icon svg { width: 24px; height: 24px; }
+      .disease-card h3 { font-size: 0.82rem; }
+      .disease-card p { font-size: 0.7rem; display: none; }
+
+      .step-card { padding: 28px 22px; }
+      .step-num { font-size: 3rem; margin-bottom: 12px; }
+      .step-card h3 { font-size: 1.05rem; }
+      .step-card p { font-size: 0.86rem; }
+      .step-label { font-size: 0.62rem; top: 18px; right: 18px; }
+
+      .test-card { padding: 22px 18px; }
+      .test-card blockquote { font-size: 0.88rem; padding-left: 14px; }
+
+      .photo-col { max-width: 260px; }
+      .photo-stat { width: 110px; bottom: -14px; right: -10px; padding: 14px 10px; }
+      .photo-stat .num { font-size: 1.7rem; }
+
+      .sobre-text h2 { font-size: clamp(1.5rem, 6vw, 2rem); }
+      .sobre-text .bio { font-size: 0.88rem; }
+
+      .cta-box { padding: 36px 20px; border-radius: 20px; }
+      .cta-box h2 { font-size: clamp(1.35rem, 6vw, 1.8rem); }
+      .cta-box p { font-size: 0.9rem; }
+      .cta-perks { gap: 6px 18px; }
+      .perk { font-size: 0.78rem; }
+      .btn-hero.cta-btn { font-size: 0.96rem; padding: 16px 22px; width: 100%; justify-content: center; }
+
+      .float-wp { bottom: 18px; right: 18px; }
+      .float-wp span { display: none; }
+      .float-wp { padding: 16px; border-radius: 50%; }
+
+      footer p { font-size: 0.72rem; }
+    }
+
+    /* ─── SCROLL REVEAL ─── */
+    .reveal {
+      opacity: 0; transform: translateY(36px);
+      transition: opacity .8s ease-out, transform .8s ease-out;
+    }
+    .reveal.visible { opacity: 1; transform: translateY(0); }
+    .reveal-stagger > * {
+      opacity: 0; transform: translateY(28px);
+      transition: opacity .7s ease-out, transform .7s ease-out;
+    }
+    .reveal-stagger.visible > *:nth-child(1) { transition-delay: 0.05s; }
+    .reveal-stagger.visible > *:nth-child(2) { transition-delay: 0.12s; }
+    .reveal-stagger.visible > *:nth-child(3) { transition-delay: 0.19s; }
+    .reveal-stagger.visible > *:nth-child(4) { transition-delay: 0.26s; }
+    .reveal-stagger.visible > *:nth-child(5) { transition-delay: 0.33s; }
+    .reveal-stagger.visible > *:nth-child(6) { transition-delay: 0.40s; }
+    .reveal-stagger.visible > *:nth-child(7) { transition-delay: 0.47s; }
+    .reveal-stagger.visible > *:nth-child(8) { transition-delay: 0.54s; }
+    .reveal-stagger.visible > * { opacity: 1; transform: translateY(0); }
+
+    /* ─── LOTTIE ARROW ─── */
+    .lottie-arrow { width: 80px; height: 80px; margin: 30px auto 0; }
+    .lottie-arrow svg path,
+    .lottie-arrow svg g { stroke: var(--gold-a) !important; fill: var(--gold-a) !important; }
+
+    /* ─── PULSE NO BOTAO FLUTUANTE ─── */
+    @keyframes pulse-glow {
+      0%, 100% { box-shadow: 0 6px 28px rgba(37,211,102,0.48), 0 0 0 0 rgba(37,211,102,0.5); }
+      50%      { box-shadow: 0 6px 28px rgba(37,211,102,0.48), 0 0 0 18px rgba(37,211,102,0); }
+    }
+    .float-wp { animation: pulse-glow 2.4s ease-out infinite, slideUp 0.5s ease 1.2s both; }
+
+    /* ─── PHOTO FRAME COM BORDA ANIMADA ─── */
+    .photo-box::before {
+      content: '';
+      position: absolute;
+      inset: -3px;
+      background: var(--gold-grad);
+      border-radius: 24px;
+      z-index: -1;
+      opacity: 0.45;
+      filter: blur(2px);
+      animation: gold-pulse 4s ease-in-out infinite;
+    }
+    .photo-col { position: relative; z-index: 1; }
+    @keyframes gold-pulse {
+      0%, 100% { opacity: 0.35; filter: blur(2px); }
+      50%      { opacity: 0.65; filter: blur(4px); }
+    }
+
+    /* ─── HOVER NOS ICONES ─── */
+    .d-icon svg, .step-num { transition: transform .35s ease; }
+    .disease-card:hover .d-icon svg { transform: scale(1.12) rotate(-5deg); }
+    .step-card:hover .step-num { transform: scale(1.06); }
+
+    /* ─── PHOTO STAT FLOAT ─── */
+    @keyframes float-stat {
+      0%, 100% { transform: translateY(0); }
+      50%      { transform: translateY(-6px); }
+    }
+    .photo-stat { animation: float-stat 3.5s ease-in-out infinite; }
+
+    /* ─── REDUCE MOTION ─── */
+    @media (prefers-reduced-motion: reduce) {
+      .reveal, .reveal-stagger > * { opacity: 1; transform: none; transition: none; }
+      .float-wp, .photo-box::before, .photo-stat { animation: none; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- SVG gradient reutilizável -->
+<svg class="svg-defs" aria-hidden="true">
+  <defs>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="20%" stop-color="#DBB57B"/>
+      <stop offset="50%" stop-color="#756142"/>
+      <stop offset="80%" stop-color="#DBB57B"/>
+    </linearGradient>
+  </defs>
+</svg>
+
+<!-- ══ HEADER ══ -->
+<header>
+  <div class="container">
+    <a href="#hero" class="logo">
+      <img src="assets/logo/logo-icon-navy.png" alt="Calgarotto" class="logo-icon-img" />
+      <div class="logo-text">
+        Dr. Renan Calgarotto
+      </div>
+    </a>
+    <a href="https://wa.me/555596779990?text=Olá%2C%20gostaria%20de%20saber%20se%20tenho%20direito%20à%20isenção%20de%20IR." class="btn-wp" target="_blank" rel="noopener">
+      <svg viewBox="0 0 448 512"><path d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z"/></svg>
+      <span class="header-cta-text">Fale pelo WhatsApp</span>
+    </a>
+  </div>
+</header>
+
+
+<!-- ══ HERO ══ -->
+<section id="hero">
+
+  <div class="hero-video-wrap">
+    <video autoplay muted loop playsinline preload="auto">
+      <source src="0_Lawyer_s_Office_Law_Office_3840x2160.mp4" type="video/mp4">
+    </video>
+  </div>
+  <div class="hero-overlay"></div>
+
+  <div class="container">
+    <div class="hero-content">
+
+      <div class="hero-badge">
+        <div class="hero-dot"></div>
+        Consulta gratuita &nbsp;·&nbsp; Atendimento em todo o RS e SC
+      </div>
+
+      <h1>
+        Aposentado com doença grave<br>
+        <span class="gold">não precisa pagar<br>imposto de renda</span>
+      </h1>
+
+      <p class="sub">
+        <strong>Câncer, diabetes, cardiopatia e outras doenças</strong> garantem isenção total do IR —
+        mesmo que você já esteja aposentado e nunca tenha sido informado sobre esse direito.
+      </p>
+
+      <a href="https://wa.me/555596779990?text=Olá%2C%20gostaria%20de%20saber%20se%20tenho%20direito%20à%20isenção%20de%20IR." class="btn-hero" target="_blank" rel="noopener">
+        <svg viewBox="0 0 448 512"><path d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z"/></svg>
+        Quero saber se tenho direito
+      </a>
+
+      <div class="hero-trust">
+        <div class="trust-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="var(--gold-a)" stroke-width="2.2"><path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+          Consulta gratuita
+        </div>
+        <div class="trust-divider"></div>
+        <div class="trust-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="var(--gold-a)" stroke-width="2.2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          Sem risco para você
+        </div>
+        <div class="trust-divider"></div>
+        <div class="trust-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="var(--gold-a)" stroke-width="2.2"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg>
+          Resposta em 24h
+        </div>
+        <div class="trust-divider"></div>
+        <div class="trust-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="var(--gold-a)" stroke-width="2.2"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75"/></svg>
+          +200 clientes atendidos
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ══ STRIP ══ -->
+<section id="strip">
+  <div class="strip-inner">
+    <!-- duplicado para loop infinito -->
+    <div class="strip-item"><svg viewBox="0 0 24 24"><path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>Atendimento em todo o RS e SC</div>
+    <div class="strip-item"><svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>Consulta 100% gratuita</div>
+    <div class="strip-item"><svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/></svg>+200 casos de sucesso</div>
+    <div class="strip-item"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>Direito Previdenciario e da Saude</div>
+    <div class="strip-item"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg>Restituição dos últimos 5 anos</div>
+    <div class="strip-item"><svg viewBox="0 0 24 24"><path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>Atendimento em todo o RS e SC</div>
+    <div class="strip-item"><svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>Consulta 100% gratuita</div>
+    <div class="strip-item"><svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/></svg>+200 casos de sucesso</div>
+    <div class="strip-item"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>Direito Previdenciario e da Saude</div>
+    <div class="strip-item"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg>Restituição dos últimos 5 anos</div>
+  </div>
+</section>
+
+
+<!-- ══ SEÇÃO 2 — SOBRE DR. RENAN ══ -->
+<section id="sobre">
+  <div class="container">
+    <div class="sobre-wrap">
+
+      <div class="photo-col reveal">
+        <div class="photo-box">
+          <img src="assets/fotos/dr-renan-bracos-cruzados.png" alt="Dr. Renan Calgarotto">
+        </div>
+        <div class="photo-stat">
+          <div class="num">+200</div>
+          <div class="lbl">casos de<br>isencao de IR</div>
+        </div>
+      </div>
+
+      <div class="sobre-text reveal">
+        <div class="tag">Quem vai te atender</div>
+        <h2>Dr. Renan <span class="gold">Calgarotto</span></h2>
+
+        <p class="bio">
+          Advogado especialista em <strong>Direito da Saude, Previdenciario e Tributario</strong>, com foco em garantir os direitos de aposentados e pensionistas portadores de doencas graves.<br><br>
+          Atua com dedicacao exclusiva em casos de <strong>isencao de Imposto de Renda</strong>, conhecendo a fundo as leis e jurisprudencias que garantem esse direito — e como aplica-las para seu beneficio.<br><br>
+          Atende em todo o <strong>Rio Grande do Sul e Santa Catarina</strong>, presencialmente ou de forma remota, com o mesmo nivel de comprometimento.
+        </p>
+
+        <div class="esp-tags">
+          <span class="esp">Direito Previdenciario</span>
+          <span class="esp">Direito da Saude</span>
+          <span class="esp">Isencao de IR</span>
+          <span class="esp">Restituicao Fiscal</span>
+        </div>
+
+        <div class="creds">
+          <div class="cred">
+            <svg viewBox="0 0 24 24"><path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+            OAB/RS — Inscrito regularmente
+          </div>
+          <div class="cred">
+            <svg viewBox="0 0 24 24"><path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+            Especializacao em Direito Previdenciario
+          </div>
+          <div class="cred">
+            <svg viewBox="0 0 24 24"><path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+            Atendimento em todo o RS e SC
+          </div>
+          <div class="cred">
+            <svg viewBox="0 0 24 24"><path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+            Mais de 200 casos de isencao bem-sucedidos
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ══ SEÇÃO 3 — QUEM TEM DIREITO ══ -->
+<section id="quem">
+  <div class="container">
+
+    <div class="center reveal" style="margin-bottom:52px;">
+      <div class="tag">Doenças que garantem isenção</div>
+      <h2 class="section-title">Você pode ter direito e <span class="gold">não saber</span></h2>
+      <p class="section-sub">A Lei 7.713/88 garante isenção total do IR para aposentados com diversas doenças graves. Veja as principais — e descubra se você se enquadra.</p>
+      <div class="gold-bar"></div>
+      <div class="lottie-arrow" id="lottieArrow1" aria-hidden="true"></div>
+    </div>
+
+    <div class="diseases-grid reveal-stagger">
+
+      <div class="disease-card featured">
+        <div class="d-icon">
+          <svg viewBox="0 0 64 64" fill="none">
+            <path d="M32 8C18.7 8 8 18.7 8 32s10.7 24 24 24 24-10.7 24-24S45.3 8 32 8zm0 8c4.4 0 8 3.6 8 8s-3.6 8-8 8-8-3.6-8-8 3.6-8 8-8zm0 34c-6 0-11.3-2.7-14.9-7 .1-4.9 10-7.6 14.9-7.6s14.8 2.7 14.9 7.6c-3.6 4.3-8.9 7-14.9 7z" fill="url(#goldGrad)"/>
+          </svg>
+        </div>
+        <h3>Cancer (Neoplasia Maligna)</h3>
+        <p>Qualquer tipo de cancer, em tratamento ativo ou em remissao</p>
+      </div>
+
+      <div class="disease-card featured">
+        <div class="d-icon">
+          <svg viewBox="0 0 64 64" fill="none">
+            <path d="M32 54s-22-13-22-28a14 14 0 0128 0 14 14 0 0128 0c0 15-22 28-22 28h-12zm0-38c-3.3 0-6 2.7-6 6M8 32h4m40 0h4M32 16v4" stroke="url(#goldGrad)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+        <h3>Cardiopatia Grave</h3>
+        <p>Doencas graves do coracao com comprometimento funcional</p>
+      </div>
+
+      <div class="disease-card featured">
+        <div class="d-icon">
+          <svg viewBox="0 0 64 64" fill="none">
+            <path d="M32 10c-8 0-14 6-14 14 0 5 2.5 9.5 6.5 12.2L22 54h20l-2.5-17.8C43.5 33.5 46 29 46 24c0-8-6-14-14-14z" stroke="url(#goldGrad)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M26 54h12M24 38h16" stroke="url(#goldGrad)" stroke-width="3.5" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <h3>Diabetes Mellitus Tipo 2</h3>
+        <p>Diabetes com diagnostico clinico comprovado por medico</p>
+      </div>
+
+      <div class="disease-card">
+        <div class="d-icon">
+          <svg viewBox="0 0 64 64" fill="none">
+            <path d="M20 44c0-8 4-14 12-18M44 44c0-8-4-14-12-18" stroke="url(#goldGrad)" stroke-width="3.5" stroke-linecap="round"/>
+            <circle cx="32" cy="22" r="6" stroke="url(#goldGrad)" stroke-width="3.5"/>
+            <path d="M16 48h32M12 54h40" stroke="url(#goldGrad)" stroke-width="3.5" stroke-linecap="round"/>
+            <circle cx="22" cy="36" r="3" fill="url(#goldGrad)"/>
+            <circle cx="42" cy="36" r="3" fill="url(#goldGrad)"/>
+          </svg>
+        </div>
+        <h3>Doenca de Parkinson</h3>
+        <p>Parkinson em qualquer estagio, com laudo medico</p>
+      </div>
+
+      <div class="disease-card">
+        <div class="d-icon">
+          <svg viewBox="0 0 64 64" fill="none">
+            <path d="M32 12c-11 0-20 9-20 20 0 4 1.2 7.8 3.3 10.9L12 54l11.2-3.3C26.2 52 29 53 32 53c11 0 20-9 20-20S43 12 32 12z" stroke="url(#goldGrad)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M24 32h4l3-6 4 12 3-6h2" stroke="url(#goldGrad)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+        <h3>Alzheimer e Demencias</h3>
+        <p>Sindrome demencial incluindo Alzheimer diagnosticado</p>
+      </div>
+
+      <div class="disease-card">
+        <div class="d-icon">
+          <svg viewBox="0 0 64 64" fill="none">
+            <path d="M22 14c-6 2-10 8-10 18 0 14 8 22 20 22s20-8 20-22c0-10-4-16-10-18" stroke="url(#goldGrad)" stroke-width="3.5" stroke-linecap="round"/>
+            <path d="M28 10c0 6-4 10-4 16s4 10 8 10 8-4 8-10-4-10-4-16" stroke="url(#goldGrad)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M28 36c0 4 4 8 4 8s4-4 4-8" stroke="url(#goldGrad)" stroke-width="3" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <h3>Doenca Renal Grave</h3>
+        <p>Nefropatia grave com comprometimento renal severo</p>
+      </div>
+
+      <div class="disease-card">
+        <div class="d-icon">
+          <svg viewBox="0 0 64 64" fill="none">
+            <path d="M12 20c0-6 6-10 12-8 2-4 6-6 10-6s8 2 10 6c6-2 12 2 12 8 0 10-8 22-22 30C20 42 12 30 12 20z" stroke="url(#goldGrad)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M32 16c-4 0-8 4-8 10s4 10 8 10" stroke="url(#goldGrad)" stroke-width="3" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <h3>Hepatopatia Grave</h3>
+        <p>Cirrose, hepatite cronica grave e outras doencas graves do figado</p>
+      </div>
+
+      <div class="disease-card featured">
+        <div class="d-icon">
+          <svg viewBox="0 0 64 64" fill="none">
+            <path d="M32 12v40M12 32h40" stroke="url(#goldGrad)" stroke-width="5" stroke-linecap="round"/>
+            <circle cx="32" cy="32" r="22" stroke="url(#goldGrad)" stroke-width="3.5"/>
+          </svg>
+        </div>
+        <h3>+15 outras doencas</h3>
+        <p>HIV/AIDS, esclerose multipla, espondiloartrose, tuberculose ativa e outras previstas em lei</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ══ SEÇÃO 3 — COMO FUNCIONA ══ -->
+<section id="como">
+  <div class="container">
+
+    <div class="center reveal" style="margin-bottom:52px;">
+      <div class="tag">Processo simples</div>
+      <h2 class="section-title">3 passos para <span class="gold">garantir seu direito</span></h2>
+      <p class="section-sub">Do primeiro contato ao resultado, cuidamos de tudo. Voce nao precisa entender de lei — e para isso que estamos aqui.</p>
+      <div class="gold-bar"></div>
+    </div>
+
+    <div class="steps-grid reveal-stagger">
+
+      <div class="step-card">
+        <div class="step-label">Gratuito</div>
+        <div class="step-num">01</div>
+        <h3>Conta seu caso</h3>
+        <p>Entre em contato pelo WhatsApp sem nenhum custo. Me fale sobre sua situacao: qual doenca, se e aposentado e qual o valor descontado de IR. Rapido e sem compromisso.</p>
+      </div>
+
+      <div class="step-card">
+        <div class="step-label">Analise tecnica</div>
+        <div class="step-num">02</div>
+        <h3>Analiso se voce tem direito</h3>
+        <p>Com base nos documentos medicos, faco a analise juridica completa para confirmar a elegibilidade a isencao do IR e calcular o valor total a receber, incluindo os ultimos 5 anos.</p>
+      </div>
+
+      <div class="step-card">
+        <div class="step-label">Sem risco</div>
+        <div class="step-num">03</div>
+        <h3>Entro com o processo</h3>
+        <p>Cuido de toda a burocracia judicial e administrativa. Garanto tanto a isencao futura quanto a restituicao dos valores pagos indevidamente. Voce so paga honorarios se ganhar.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ══ SEÇÃO 4 — DEPOIMENTOS ══ -->
+<section id="depoimentos">
+  <div class="container">
+
+    <div class="center reveal" style="margin-bottom:52px;">
+      <div class="tag">Resultados reais</div>
+      <h2 class="section-title">O que nossos clientes <span class="gold">dizem</span></h2>
+      <p class="section-sub">Familias que nao sabiam que tinham direito e hoje vivem com mais tranquilidade financeira.</p>
+      <div class="gold-bar"></div>
+      <div class="lottie-arrow" id="lottieArrow2" aria-hidden="true"></div>
+    </div>
+
+    <div class="test-grid reveal-stagger">
+
+      <div class="test-card">
+        <div class="stars">
+          <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+        </div>
+        <blockquote>"Meu marido tem cardiopatia grave e nunca nos informaram sobre a isencao. Com o Dr. Renan conseguimos a isencao e a restituicao de 5 anos de IR pago indevidamente. Nao acreditavamos que era possivel."</blockquote>
+        <div class="test-author">
+          <div class="t-avatar">MR</div>
+          <div>
+            <div class="t-name">Maria R.</div>
+            <div class="t-city">Porto Alegre — RS</div>
+          </div>
+        </div>
+        <div class="t-badge">
+          <svg viewBox="0 0 24 24"><path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+          Isencao garantida + restituicao
+        </div>
+      </div>
+
+      <div class="test-card">
+        <div class="stars">
+          <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+        </div>
+        <blockquote>"Aposentado com diabetes tipo 2, pagava quase R$800 por mes de IR. Hoje estou totalmente isento. O atendimento do Dr. Renan foi rapido, transparente e sem nenhuma complicacao para mim."</blockquote>
+        <div class="test-author">
+          <div class="t-avatar">JS</div>
+          <div>
+            <div class="t-name">Jose S.</div>
+            <div class="t-city">Florianopolis — SC</div>
+          </div>
+        </div>
+        <div class="t-badge">
+          <svg viewBox="0 0 24 24"><path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+          Isencao total do IR
+        </div>
+      </div>
+
+      <div class="test-card">
+        <div class="stars">
+          <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+        </div>
+        <blockquote>"Minha mae tem Parkinson e descobrimos o direito a isencao so com 72 anos. Conseguimos a isencao e ainda recebemos de volta tudo que havia sido descontado indevidamente. Obrigada, Dr. Renan!"</blockquote>
+        <div class="test-author">
+          <div class="t-avatar">CA</div>
+          <div>
+            <div class="t-name">Carla A.</div>
+            <div class="t-city">Caxias do Sul — RS</div>
+          </div>
+        </div>
+        <div class="t-badge">
+          <svg viewBox="0 0 24 24"><path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+          Restituicao + isencao futura
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+
+
+<!-- ══ SEÇÃO 6 — CTA FINAL ══ -->
+<section id="cta">
+  <div class="container">
+    <div class="cta-box reveal">
+      <div class="tag">Consulta 100% gratuita</div>
+      <h2>Consulta gratuita —<br><span class="gold">atendo em todo o RS e SC</span></h2>
+      <p>Nao deixe o governo continuar descontando um imposto que a lei <strong>ja garante que voce nao deve pagar.</strong> Entre em contato agora e descubra seu direito em minutos.</p>
+
+      <div class="cta-perks">
+        <div class="perk">
+          <svg viewBox="0 0 24 24"><path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+          Sem custo inicial
+        </div>
+        <div class="perk">
+          <svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          Sigilo total
+        </div>
+        <div class="perk">
+          <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg>
+          Resposta rapida
+        </div>
+        <div class="perk">
+          <svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/></svg>
+          Atendimento remoto
+        </div>
+      </div>
+
+      <a href="https://wa.me/555596779990?text=Olá%2C%20gostaria%20de%20uma%20consulta%20gratuita%20sobre%20isenção%20de%20IR%20para%20aposentados." class="btn-hero" target="_blank" rel="noopener">
+        <svg viewBox="0 0 448 512"><path d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z"/></svg>
+        Quero minha consulta gratuita agora
+      </a>
+    </div>
+  </div>
+</section>
+
+
+<!-- ══ FOOTER ══ -->
+<footer>
+  <div class="container">
+    <p>
+      &copy; 2026 Dr. Renan Calgarotto &mdash; OAB/RS &nbsp;&middot;&nbsp; Direito Previdenciario e da Saude<br>
+      Atendimento em todo o Rio Grande do Sul e Santa Catarina &nbsp;&middot;&nbsp;
+      <a href="mailto:contato@calgarottoadv.com.br">contato@calgarottoadv.com.br</a>
+    </p>
+    <p style="margin-top:10px;font-size:0.72rem;opacity:0.45;">
+      Este site tem fins informativos. A analise de cada caso e individual e os resultados podem variar.
+    </p>
+  </div>
+</footer>
+
+
+<!-- ══ WHATSAPP FLUTUANTE ══ -->
+<a href="https://wa.me/555596779990?text=Olá%2C%20gostaria%20de%20saber%20se%20tenho%20direito%20à%20isenção%20de%20IR." class="float-wp" target="_blank" rel="noopener" aria-label="Falar pelo WhatsApp">
+  <svg viewBox="0 0 448 512"><path d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z"/></svg>
+  <span>Falar agora</span>
+</a>
+
+<!-- ══ SCROLL REVEAL ══ -->
+<script>
+  (function () {
+    var targets = document.querySelectorAll('.reveal, .reveal-stagger');
+    if (!('IntersectionObserver' in window)) {
+      targets.forEach(function (el) { el.classList.add('visible'); });
+      return;
+    }
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          io.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12, rootMargin: '0px 0px -50px 0px' });
+    targets.forEach(function (el) { io.observe(el); });
+  })();
+</script>
+
+<!-- ══ LOTTIE ANIMATIONS ══ -->
+<script>
+  (function () {
+    if (typeof lottie === 'undefined') return;
+    var arrowAnim = {
+      "v":"5.7.4","fr":30,"ip":0,"op":60,"w":120,"h":120,"nm":"arrow","ddd":0,"assets":[],
+      "layers":[{
+        "ddd":0,"ind":1,"ty":4,"nm":"arrow","sr":1,
+        "ks":{
+          "o":{"a":1,"k":[
+            {"t":0,"s":[40],"i":{"x":[0.4],"y":[1]},"o":{"x":[0.6],"y":[0]}},
+            {"t":30,"s":[100],"i":{"x":[0.4],"y":[1]},"o":{"x":[0.6],"y":[0]}},
+            {"t":60,"s":[40]}
+          ]},
+          "r":{"a":0,"k":0},
+          "p":{"a":1,"k":[
+            {"t":0,"s":[60,40,0],"i":{"x":0.4,"y":1},"o":{"x":0.6,"y":0}},
+            {"t":30,"s":[60,70,0],"i":{"x":0.4,"y":1},"o":{"x":0.6,"y":0}},
+            {"t":60,"s":[60,40,0]}
+          ]},
+          "a":{"a":0,"k":[0,0,0]},
+          "s":{"a":0,"k":[100,100,100]}
+        },
+        "ao":0,
+        "shapes":[{
+          "ty":"gr",
+          "it":[
+            {"ind":0,"ty":"sh","ks":{"a":0,"k":{
+              "i":[[0,0],[0,0],[0,0]],
+              "o":[[0,0],[0,0],[0,0]],
+              "v":[[-25,-15],[0,15],[25,-15]],
+              "c":false
+            }}},
+            {"ty":"st","c":{"a":0,"k":[0.859,0.710,0.482,1]},"o":{"a":0,"k":100},"w":{"a":0,"k":8},"lc":2,"lj":2},
+            {"ty":"tr","p":{"a":0,"k":[0,0]},"a":{"a":0,"k":[0,0]},"s":{"a":0,"k":[100,100]},"r":{"a":0,"k":0},"o":{"a":0,"k":100}}
+          ]
+        }],
+        "ip":0,"op":60,"st":0,"bm":0
+      }]
+    };
+    ['lottieArrow1', 'lottieArrow2'].forEach(function (id) {
+      var el = document.getElementById(id);
+      if (!el) return;
+      lottie.loadAnimation({
+        container: el,
+        renderer: 'svg',
+        loop: true,
+        autoplay: true,
+        animationData: arrowAnim
+      });
+    });
+  })();
+</script>
+
+</body>
+</html>
